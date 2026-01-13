@@ -62,6 +62,3 @@ clear, non-technical insights.
 Open to **contract, part-time, or project-based** analytics work.
 
 ---
-
-📄 Want a short analysis like this for your data?  
-Feel free to reach out.
